@@ -1,0 +1,31 @@
+name: Publish verified KOrder Kiosk 0.5.10
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'korder-eric/korder-releases' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check the six approved files and publish this kiosk release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: korder-eric/korder-releases
+        run: |
+          set -euo pipefail
+          tag=korder-kiosk-v0.5.10
+          verify_draft() {
+            gh api repos/korder-eric/korder-releases/releases/491318570 |
+              jq -e '.draft and (.prerelease | not) and .tag_name == "korder-kiosk-v0.5.10" and .target_commitish == "f8eed2488430c2f56d07b6185a044c5fd5e73a54" and (.assets | length == 6) and all(.assets[]; .state == "uploaded" and (.name == "SHA256SUMS" or (.name | test("^KOrder-Kiosk-0[.]5[.]10-(Android[.]apk|(x64|arm64)-setup[.]exe([.]sig)?)$"))))' >/dev/null
+          }
+          verify_draft
+          mkdir assets
+          cd assets
+          gh release download "$tag" --repo "$GH_REPO"
+          echo 'c9300d25e885609b086f87efd240b551fb36e67b958ca0b8d0c640183fc28fae  SHA256SUMS' | sha256sum --check -
+          sha256sum --strict --check SHA256SUMS
+          verify_draft
+          gh release edit "$tag" --repo "$GH_REPO" --draft=false --latest=false
