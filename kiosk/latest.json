@@ -1,22 +1,22 @@
 {
   "app": "app.korder.kiosk",
-  "version": "0.5.10",
+  "version": "0.5.12",
   "channel": "production",
-  "pub_date": "2026-12-21T14:12:32.010Z",
+  "pub_date": "2026-12-25T21:40:55.432Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/korder-eric/korder-releases/releases/download/korder-kiosk-v0.5.10/KOrder-Kiosk-0.5.10-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN08xS0oxUVhLWnhyZW9xVGJ3R3RmenBTZjArWktvWGxNUlFkRlZvVU1kNzMxMFdCRVora0FMdmJ0bG9ublRiT0lvTC81R05Da2pUeFFnK21yK2hDRHNlNS9WcFZka3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODYxNzI0CWZpbGU6S09yZGVyLUtpb3NrLTAuNS4xMC14NjQtc2V0dXAuZXhlClJVbzc2YnhtVjd5UEhQTmFBSFVxTC9SYS9GRFpNREp0aGtBTUNsRG42M3UyaGRNVlRldmFEb2R3WUVnTkRXL0ZKNUFxWkZhWGJIZ3Z5UmlxeWdlUUNnPT0K"
+      "url": "https://github.com/korder-eric/korder-releases/releases/download/korder-kiosk-v0.5.12/KOrder-Kiosk-0.5.12-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN08xS0oxUVhLWnhxeEFyWWQ0VEg3OExJQ0d1dURKbXdhdk5qeE1XcE9yc09TamtLOTRlZ05JY3FOSGo2OUNMZWRid3k1NnBuWEh3bXJwaFgwTm1pelo3ZmN2UW5NV3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjM0NjUxCWZpbGU6S09yZGVyLUtpb3NrLTAuNS4xMi14NjQtc2V0dXAuZXhlClROelF6RXMwbDZVU2J5dlVnR1pGQ1Mxa2lXbnZyamwwd1B1eXBFUU82YnpITWhhNHRML2RWM2VPdmliZjEwWURuWHRFQ3c3VFVxVnhuQ0NJaEo5ZERBPT0K"
     },
     "windows-aarch64": {
-      "url": "https://github.com/korder-eric/korder-releases/releases/download/korder-kiosk-v0.5.10/KOrder-Kiosk-0.5.10-arm64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN08xS0oxUVhLWnovcHkwSFMzWlF4eElzclVXL1dlVnh6VnZ6bUF6L0d3Um05MUJMemo0NHAvYlZZaThxN0lGOWg1VWlIb1dON2ljWjRyT09BTUhQcTFNZTRsdks2bHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODYyMjQ2CWZpbGU6S09yZGVyLUtpb3NrLTAuNS4xMC1hcm02NC1zZXR1cC5leGUKb21aUlRTbDRTeGhLN3UwdzZwWC9HTCtkTXNvTFNwZmhqYUwvRjFCbmVCbEhLRWhBdFUyb1U5Ym5FSFhSbHRjVS9zN0VLcll0dlhOK25FQ3Y4YVVLQmc9PQo="
+      "url": "https://github.com/korder-eric/korder-releases/releases/download/korder-kiosk-v0.5.12/KOrder-Kiosk-0.5.12-arm64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN08xS0oxUVhLWjV3MmVOTE5GYjVwWTBiKzNQbnFrWjRUckRwZE5VUFZIM2RXdlhJbE05Wjhqd1BsWVgwUVBRVVE0UTJwOU02UFZnb2xwbXRtVmJpbFJRWkRRdXpZU3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjM0NzQxCWZpbGU6S09yZGVyLUtpb3NrLTAuNS4xMi1hcm02NC1zZXR1cC5leGUKNFArakFGWllWNUJ0VnJuV2c2RWtsUWlRQ0FaTlczcitBejVKQWI4cC9XOUozOXFQcm1TZWpVdDNlYjJ1UmNZelVRdFIrOUFVQm01TTlFb1FIUXg3QXc9PQo="
     }
   },
   "android": {
     "packageName": "app.korder.kiosk",
-    "versionCode": 17,
-    "url": "https://github.com/korder-eric/korder-releases/releases/download/korder-kiosk-v0.5.10/KOrder-Kiosk-0.5.10-Android.apk",
-    "sha256": "834af2e0b81c7d09cb2404ba558bd920acbda6a461705eb1fd1e54975288166d"
+    "versionCode": 19,
+    "url": "https://github.com/korder-eric/korder-releases/releases/download/korder-kiosk-v0.5.12/KOrder-Kiosk-0.5.12-Android.apk",
+    "sha256": "60b4eb8039cc7271ac84f1a960d112716dac2c701288f9229c36af62760be513"
   }
 }
